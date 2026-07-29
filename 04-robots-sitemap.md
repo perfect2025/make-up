@@ -1,0 +1,16 @@
+<h1>Robots.txt与Sitemap提交策略：给蜘蛛画一张清晰的地图</h1><br>2026年07月29日09时55分00秒<br><h2>正确编写robots.txt避免误伤重要页面</h2><br><p>robots.txt是网站与搜索引擎蜘蛛沟通的第一道协议，写错一行规则就可能导致整站被禁止抓取。常见的错误包括误将CSS、JS等渲染必需的静态资源目录屏蔽掉，导致百度无法正确渲染页面，进而误判为低质量页面。建议只屏蔽后台管理目录、搜索结果页、重复参数页等真正不需要被收录的路径，并且在修改后一定要用百度站长平台的robots检测工具验证效果，而不是直接上线生产环境。</p><br><p>对于希望被收录但暂时不想被频繁抓取的目录，也可以配合Crawl-delay等规则合理调节抓取频率，避免对服务器造成过大压力。</p><br><br><h2>Sitemap的规范提交与更新</h2><br><p>XML格式的网站地图能主动告诉百度网站上有哪些页面、更新频率如何、相对重要程度怎样。建议按照栏目或内容类型拆分成多个sitemap子文件，并用一个sitemap索引文件统一管理，这样在网站规模扩大后依然便于维护。每次新增大批量内容后，应当及时更新sitemap并主动在百度站长平台提交，同时开启自动推送或API主动推送功能，让新页面能第一时间进入百度的抓取队列，而不是被动等待蜘蛛自然发现。</p><br><p>需要注意的是，sitemap中列出的链接应当全部是可正常访问、返回200状态码的有效页面，混入死链或跳转链接会降低百度对sitemap整体质量的信任度。</p>
+<br>https://www.7777jia.com/app/mcgw/
+<br>https://www.7777jia.com/game/qpyx/
+<br>https://www.7777jia.com/app/zwfw/
+<br>https://www.7777jia.com/soft/
+<br>https://www.7777jia.com/youxi/
+<br>https://www.7777jia.com/soft/yydt/
+<br>https://www.7777jia.com/soft/wsgw/
+<br>https://www.7777jia.com/soft/wlrj/
+<br>https://www.7777jia.com/soft/xtgj/
+<br>https://www.7777jia.com/soft/yyrj/
+<br>https://www.7777jia.com/soft/hyrj/
+<br>https://www.7777jia.com/soft/bckf/
+<br>https://www.7777jia.com/soft/ltrj/
+<br>https://www.7777jia.com/soft/aqrj/
+<br>https://www.7777jia.com/soft/dmtl/
